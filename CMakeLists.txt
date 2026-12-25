@@ -6,4 +6,6 @@ project(nrf_face_display)
 target_sources(app PRIVATE
     src/main.c
     src/Display.c
+    src/Touch.c
+    src/Face.c
 )
