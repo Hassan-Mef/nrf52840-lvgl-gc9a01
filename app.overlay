@@ -3,3 +3,8 @@
  * Display control GPIOs: P1.10 (RST), P1.11 (DC), P1.12 (CS).
  * SPI signals use the board's arduino_spi devicetree node.
  */
+
+
+ &arduino_spi {
+    status = "okay";
+};
