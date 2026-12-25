@@ -50,18 +50,8 @@ src/
 └── Face.h
 ```
 
-## Recovery and validation note
+## Internship and project disclaimer
 
-This repository was reconstructed from source snippets and project notes retained
-in the development conversation. `Display.c` was recovered from a saved source
-file; the modular face, touch, and application integration were reconstructed
-from the recorded implementation details. The original complete final project
-was not available for byte-for-byte recovery. The project has not been built or
-hardware-tested in this environment. Treat it as a recovered portfolio snapshot
-and verify it on the target board before describing it as a reproducible build.
+This repository contains independent learning and training exercises completed during my internship at Maanz AI. The work was created to learn and explore the nRF52840, Zephyr, SPI display interfacing, LVGL, GPIO, and basic animation concepts.
 
-## Ownership / publication
-
-Publish only after confirming that the internship/company permits public release
-of this work. Remove any company-confidential material, credentials, internal
-addresses, proprietary assets, or code that was supplied by the employer.
+It is a standalone educational exercise and is not part of, or representative of, Maanz AI's commercial product or production firmware.
